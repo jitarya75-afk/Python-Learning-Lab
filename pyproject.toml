@@ -1,0 +1,49 @@
+
+# ==========================================
+# PYTHON LEARNING LAB
+# Project Configuration
+# ==========================================
+
+[project]
+name = "python-learning-lab"
+version = "0.1.0"
+description = "A structured Python learning and experimentation laboratory"
+requires-python = ">=3.11"
+
+# ==========================================
+# BLACK - Code Formatting
+# ==========================================
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+# ==========================================
+# RUFF - Code Quality
+# ==========================================
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+# ==========================================
+# MYPY - Type Checking
+# ==========================================
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+# ==========================================
+# PYTEST - Automated Testing
+# ==========================================
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
